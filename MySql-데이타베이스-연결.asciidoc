@@ -1,0 +1,16 @@
+
+1. pom.xml 파일에 의존성 추가
+
+`<dependency> 
+    <groupId>mysql</groupId>
+    <artifactId>mysql-connector-java</artifactId>
+</dependency>`
+
+
+2. application.properties 파일 수정
+
+`spring.datasource.jdbc-url=jdbc:mysql://localhost:3306/DB명작성?useSSL=false&characterEncoding=UTF-8&serverTimezone=UTC
+spring.datasource.username=유저명
+spring.datasource.password=패스워드
+spring.datasource.driver-class-name=org.postgresql.Driver`
+
