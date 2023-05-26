@@ -1,0 +1,25 @@
+1. RestTemplate 이란?
+
+2. Naver book 검색 api
+
+`https://developers.naver.com/docs/serviceapi/search/book/book.md`
+
+3. 검색결과 저장
+
+--테이블 생성
+
+`CREATE TABLE tb_book (
+    isbn character varying(20) PRIMARY KEY,
+    link character varying(200) NOT NULL,
+    image character varying(200) NOT NULL,
+    author character varying(50) NOT NULL,
+    discount character varying(20) NOT NULL,
+    publisher character varying(100) NOT NULL,
+    pubdate character(8) NOT NULL,
+    description text not null
+);`
+
+
+
+
+
